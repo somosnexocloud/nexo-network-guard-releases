@@ -1,0 +1,9 @@
+{
+    "version":  "1.0.0",
+    "build":  "2026.12.15.001",
+    "releaseDate":  "2026-12-15",
+    "downloadUrl":  "https://github.com/somosnexocloud/nexo-network-guard-releases/releases/download/v1.0.0/NEXO.Network.Guard.Setup.exe",
+    "sha256":  "b1c7c7ecb7bf24855022dd5e4e72ae17d0b04cd5ea014fe6a1eaba0dd2389f65",
+    "changelog":  "- Instalacion oficial con firma digital y entrega de constancia.\n- Notificaciones en tiempo real de conexiones, red y dispositivos LAN.\n- Excepciones individuales y modales redondeados estilo NEXO.",
+    "mandatory":  false
+}
