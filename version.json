@@ -1,9 +1,9 @@
 {
-    "version":  "1.1.0",
-    "build":  "2026.12.15.002",
+    "version":  "1.2.0",
+    "build":  "2026.12.15.003",
     "releaseDate":  "2026-12-15",
-    "downloadUrl":  "https://github.com/somosnexocloud/nexo-network-guard-releases/releases/download/v1.1.0/NEXO.Network.Guard.Setup.exe",
-    "sha256":  "1a0dbd85ffd69c5157ab74faf474b8bf3d36897a280a4e34fc7f896b26aa29c2",
-    "changelog":  "- Alertas sonoras diferenciadas (Sistema Critico, Sistema y Nueva Conexion).\n- Pantallas oficiales de actualizacion NEXO con identidad \u0027Seguimos evolucionando para cuidarte mejor\u0027.\n- Exclusion segura de Antigravity IDE de alertas preventivas.",
+    "downloadUrl":  "https://github.com/somosnexocloud/nexo-network-guard-releases/releases/download/v1.2.0/NEXO.Network.Guard.Setup.exe",
+    "sha256":  "20769b5ab9555a4c77b352c3add33c84888be204fa1249f05ae14088bb78c524",
+    "changelog":  "- Nuevo diseno limpio con cabeceras transparentes NEXO, barra lateral clara, franja azul noche y pulso vivo en Proteccion activa.\n- Modales con ajuste automatico de altura, reborde degradado animado y botones con iluminacion al pasar el cursor.\n- Iconos vectoriales finos, licencia con Titular y Correo separados y boton para calificar y enviar sugerencias.\n- Velocimetro 0 Kbps a 1000 Mbps con aguja animada en Uso de red y modal Medir, deteccion LAN mejorada con bloqueo en Firewall y alertas sonoras WinMM.",
     "mandatory":  false
 }
