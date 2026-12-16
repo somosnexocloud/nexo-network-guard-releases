@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.1",
-    "build":  "2026.12.16.004",
+    "version":  "1.2.2",
+    "build":  "2026.12.16.005",
     "releaseDate":  "2026-12-16",
-    "downloadUrl":  "https://github.com/somosnexocloud/nexo-network-guard-releases/releases/download/v1.2.1/NEXO.Network.Guard.Setup.exe",
-    "sha256":  "55ecc0f00197064442b483f8548a90d0a7f039ddab37a0f81b6bc318128ed3fa",
-    "changelog":  "- Alertas por voz NEXO integradas (alerta critica, sistema y nueva conexion) + selector de voz/tonos.\n- Tarjetas de alerta NEXO glass (10 s critica con icono octagonal y 4 s resto + aviso Seguimos protegiendote).\n- Archivo CHANGELOG.txt en carpeta de instalacion e historial de versiones consultable desde Acerca de.",
+    "downloadUrl":  "https://github.com/somosnexocloud/nexo-network-guard-releases/releases/download/v1.2.2/NEXO.Network.Guard.Setup.exe",
+    "sha256":  "57ad8f98d39bc0da216693af1825543f9ba1640fc107365cc827a476e95c83a9",
+    "changelog":  "- Motor de escaneo LAN reescrito en tiempo real (~2.8 s frente a ~54 s anteriores) con limpieza de cache ARP obsoleta.\n- Retiro inmediato de dispositivos desconectados y alerta instantanea al reconectar celulares o nuevos equipos.\n- Instalador oficial con version y compilacion visibles desde la pantalla de bienvenida.",
     "mandatory":  false
 }
